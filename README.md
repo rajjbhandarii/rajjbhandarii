@@ -1,4 +1,4 @@
-[ReadMe (2).md](https://github.com/user-attachments/files/36866621/ReadMe.2.md)
+[ReadMe.md](https://github.com/user-attachments/files/36866621/ReadMe.2.md)
 # 💫 About Me:
 🎓 Currently in my 4th year of B.E./B.Tech in Information Technology at Laxmi Institute of Technology, Sarigam.<br><br>💻 Passionate about full-stack development, actively sharpening my skills in Angular and Spring Boot.<br><br>🚀 Focused on staying up to date with modern frameworks, clean architecture, and scalable backend services.<br><br>🌐 Explore my work and projects on my personal portfolio.<br><br>📫 Reach me at bhandarirajjj@gmail.com or connect on LinkedIn.
 
