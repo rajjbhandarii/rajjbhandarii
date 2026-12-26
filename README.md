@@ -1,21 +1,86 @@
-# 💫 About Me:
-I am currently pursuing a Bachelor's degree 4rd year in Information Technology at Laxmi Institute of Technology, Sarigam. <br><br>I am passionate about full stack development and actively building my skills in modern frameworks like Angular & Spring Boot.<br><br>My focus is on staying updated with the latest technologies to grow as a proficient and innovative IT professional.<br>
+[readme.md](https://github.com/user-attachments/files/36865841/readme.md)
+# Hi, I'm Raj Bhandari 👋
 
+**Final-Year IT Student & Full-Stack Developer** from India — building modern web applications and microservices with **Angular**, **Spring Boot**, **TypeScript**, and **Node.js**.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rajjbhandarii) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rajjbhandarii) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhandarirajjj@gmail.com) 
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rajjbhandarii&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=rajjbhandarii&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rajjbhandarii&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[Portfolio](https://www.google.com/search?q=https%3A%2F%2Frajbhandari.vercel.app%2F)
+[LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Frajjbhandarii)
+[Instagram](https://www.google.com/search?q=https%3A%2F%2Fwww.instagram.com%2Frajjbhandarii)
+[](mailto:bhandarirajjj@gmail.com)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=rajjbhandarii&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About Me
+
+- 🎓 Currently in my **4th year of B.E./B.Tech in Information Technology** at **Laxmi Institute of Technology, Sarigam**.
+- 💻 Passionate about **full-stack development**, actively sharpening my skills in **Angular** and **Spring Boot**.
+- 🚀 Focused on staying up to date with modern frameworks, clean architecture, and scalable backend services.
+- 🌐 Explore my work and projects on my [personal portfolio](https://www.google.com/search?q=https%3A%2F%2Frajbhandari.vercel.app%2F).
+- 📫 Reach me at [bhandarirajjj@gmail.com](mailto:bhandarirajjj@gmail.com) or connect on [LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Frajjbhandarii).
+
+---
+
+## Tech Stack
+
+| Category | Technologies |
+| --- | --- |
+| **Languages** |       |
+| **Frameworks & Runtime** |     |
+| **Databases** |   |
+| **Tools & Deployment** |     |
+
+---
+
+## Featured Projects
+
+| Repository | Primary Language | Highlights |
+| --- | --- | --- |
+| [SpringBoot-Microservices](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frajjbhandarii%2FSpringBoot-Microservices) | Java | Microservices exploration and backend architecture with Spring Boot *(add a short description)* |
+| [DE-project-frontend](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frajjbhandarii%2FDE-project-frontend) | TypeScript | Frontend application for Design Engineering project *(add a short description)* |
+| [De-project-backend](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frajjbhandarii%2FDe-project-backend) | JavaScript | Backend API powering the Design Engineering project *(add a short description)* |
+| [roadRescueAdmin](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frajjbhandarii%2FroadRescueAdmin) | TypeScript | Admin interface for Road Rescue *(add a short description)* |
+| [chemlab](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frajjbhandarii%2Fchemlab) | TypeScript | Chemistry lab web application *(add a short description)* |
+| [framework](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frajjbhandarii%2Fframework) | TypeScript | Framework experiments and prototypes *(add a short description)* |
+| [portfolio](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frajjbhandarii%2Fportfolio) | CSS | Source code for my personal portfolio site |
+
+---
+
+## Current GitHub Stats
+
+
+
+
+
+
+| Metric | Value |
+| --- | --- |
+| **Contributions (past year)** | 153 |
+| **Public repositories** | 8 |
+| **Stars earned** | 1 |
+| **Active contribution years** | 2024, 2025, 2026 |
+| **Profile tier** | GitHub Pro |
+
+*Live dynamic widgets (optional — note that third-party stat image services can occasionally fail to render):*
+
+&lt;p align=&quot;left&quot;&gt;
+  &lt;img src=&quot;https://github-readme-stats.vercel.app/api?username=rajjbhandarii&amp;theme=dark&amp;hide_border=false&amp;include_all_commits=true&amp;count_private=false&quot; alt=&quot;rajjbhandarii&#39;s GitHub Stats&quot; height=&quot;165&quot; /&gt;
+  &lt;img src=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=rajjbhandarii&amp;theme=dark&amp;hide_border=false&amp;layout=compact&quot; alt=&quot;Top Languages&quot; height=&quot;165&quot; /&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;left&quot;&gt;
+  &lt;img src=&quot;https://streak-stats.demolab.com/?user=rajjbhandarii&amp;theme=dark&amp;hide_border=false&quot; alt=&quot;GitHub Streak Stats&quot; /&gt;
+&lt;/p&gt;
+
+---
+
+## Quote of the Day
+
+
+
+---
+
+## Connect & Collaborate
+
+I'm always open to collaborating on full-stack web apps, Spring Boot / Angular projects, and student developer initiatives. Feel free to open an issue, start a discussion, or drop a message!
+
+
