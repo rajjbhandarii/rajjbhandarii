@@ -1,4 +1,3 @@
-[ReadMe.md](https://github.com/user-attachments/files/36866621/ReadMe.2.md)
 # 💫 About Me:
 🎓 Currently in my 4th year of B.E./B.Tech in Information Technology at Laxmi Institute of Technology, Sarigam.<br><br>💻 Passionate about full-stack development, actively sharpening my skills in Angular and Spring Boot.<br><br>🚀 Focused on staying up to date with modern frameworks, clean architecture, and scalable backend services.<br><br>🌐 Explore my work and projects on my personal portfolio.<br><br>📫 Reach me at bhandarirajjj@gmail.com or connect on LinkedIn.
 
@@ -12,6 +11,9 @@
 ![](https://github-readme-stats.shion.dev/api?username=rajjbhandarii&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=rajjbhandarii&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=rajjbhandarii&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
 [![](https://komarev.com/ghpvc/?username=rajjbhandarii&icon=0&color=0)](https://visitcount.itsvg.in)
