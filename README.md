@@ -60,23 +60,6 @@
 | **Active contribution years** | 2024, 2025, 2026 |
 | **Profile tier** | GitHub Pro |
 
-*Live dynamic widgets (optional — note that third-party stat image services can occasionally fail to render):*
-
-&lt;p align=&quot;left&quot;&gt;
-  &lt;img src=&quot;https://github-readme-stats.vercel.app/api?username=rajjbhandarii&amp;theme=dark&amp;hide_border=false&amp;include_all_commits=true&amp;count_private=false&quot; alt=&quot;rajjbhandarii&#39;s GitHub Stats&quot; height=&quot;165&quot; /&gt;
-  &lt;img src=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=rajjbhandarii&amp;theme=dark&amp;hide_border=false&amp;layout=compact&quot; alt=&quot;Top Languages&quot; height=&quot;165&quot; /&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;left&quot;&gt;
-  &lt;img src=&quot;https://streak-stats.demolab.com/?user=rajjbhandarii&amp;theme=dark&amp;hide_border=false&quot; alt=&quot;GitHub Streak Stats&quot; /&gt;
-&lt;/p&gt;
-
----
-
-## Quote of the Day
-
-
-
 ---
 
 ## Connect & Collaborate
